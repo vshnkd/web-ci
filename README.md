@@ -6,3 +6,5 @@
 
     docker build -t web-ci .
     docker run -d -p 8080:80 web-ci
+
+Деплой у GitLab CI запускається вручну (when: manual).
